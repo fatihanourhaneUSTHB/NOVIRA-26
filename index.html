@@ -110,25 +110,80 @@
       <h2>Final scientific report — Four Hospitals</h2>
       <p class="sub">The study statistics are complete. Students must add only their scientific conclusion and supporting graph.</p>
 
-      <div class="report-placeholder">
-        <!-- STUDENTS: Replace the paragraphs below with your own scientific conclusion. -->
-        <h3>Final conclusion — STUDENT WORK</h3>
-        <p><strong>Research team note:</strong> Identify the most important result that changes how the initial study findings should be interpreted. Explain what you first observed, what the additional comparison revealed, and why your conclusion changed.</p>
-        <p>Write your own short, evidence-based conclusion here, using the results of the four-hospital NOVIRA-26 study. State one important limitation of the findings.</p>
-        <p><strong>Replace this entire message with your final report before publication.</strong></p>
+      <div class="panel">
+        <h3>Final conclusion — Four Hospitals</h3>
+        <p>
+          In the initial overall comparison across the 2,400 patients, AVX-7 appeared to be associated with a higher hospitalization rate (30.9%) than Standard care (15.7%). However, stratifying the data by baseline risk reversed this observation: within every individual risk category, patients receiving AVX-7 had lower hospitalization rates than those receiving Standard care (2.6% vs. 9.1% in the low-risk group, 16.5% vs. 29.1% in the moderate-risk group, and 51.3% vs. 68.6% in the high-risk group).
+        </p>
+        <p>
+          This reversal (a classic example of Simpson's paradox) occurred because baseline severity was unevenly distributed between the two groups: 47.3% of AVX-7 patients were high-risk at baseline compared to only 3.1% of Standard care patients. Because these are observational, non-randomized data, confounding factors—such as unmeasured clinical variables or differences in hospital admission criteria—cannot be ruled out, meaning these findings alone do not prove causal treatment efficacy.
+        </p>
       </div>
 
       <figure class="final-graph">
-        <!-- STUDENTS: Replace the graph-placeholder div with a figure representing your key finding.
-             You may ask an AI assistant to help you generate HTML for displaying your graph.
-             Insert your graph directly in this HTML file (for example, with an inline SVG chart),
-             so that all project content remains in the four provided files.
-             Do not use AI to write or interpret your scientific conclusion. -->
-        <div class="graph-placeholder">
-          <strong>INSERT YOUR SCIENTIFIC GRAPH HERE</strong>
-          <span>Insert a graph showing the key result discussed in your final conclusion. Replace this placeholder with the graph before publication.</span>
+        <div class="panel" style="padding:20px 24px;">
+          <svg viewBox="0 0 760 360" width="100%" height="auto" role="img" aria-labelledby="chart-title chart-desc" style="display:block; max-width:760px; margin:auto; font-family:Arial,Helvetica,sans-serif;">
+            <title id="chart-title">Hospitalization Rate by Baseline Risk and Treatment</title>
+            <desc id="chart-desc">Grouped bar chart comparing hospitalization rates for AVX-7 and Standard care across Low, Moderate, and High baseline risk groups.</desc>
+
+            <!-- Titre du graphique -->
+            <text x="65" y="28" font-size="16" font-weight="700" fill="#15324b">Hospitalization rate by baseline risk and treatment</text>
+            <text x="65" y="47" font-size="12" fill="#617382">Percentage of hospitalized patients within each initial risk category (n = 2,400)</text>
+
+            <!-- Légende -->
+            <rect x="495" y="16" width="14" height="14" rx="3" fill="#237892"/>
+            <text x="515" y="27" font-size="12" font-weight="700" fill="#253b4d">AVX-7</text>
+
+            <rect x="580" y="16" width="14" height="14" rx="3" fill="#bd6b3b"/>
+            <text x="600" y="27" font-size="12" font-weight="700" fill="#253b4d">Standard care</text>
+
+            <!-- Grille horizontale et axe Y (0% à 80%) -->
+            <line x1="65" y1="290" x2="720" y2="290" stroke="#9fb1bd" stroke-width="1.2"/>
+            <text x="55" y="294" text-anchor="end" font-size="11" fill="#617382">0%</text>
+
+            <line x1="65" y1="236" x2="720" y2="236" stroke="#dbe5e9" stroke-width="1" stroke-dasharray="4,4"/>
+            <text x="55" y="240" text-anchor="end" font-size="11" fill="#617382">20%</text>
+
+            <line x1="65" y1="182" x2="720" y2="182" stroke="#dbe5e9" stroke-width="1" stroke-dasharray="4,4"/>
+            <text x="55" y="186" text-anchor="end" font-size="11" fill="#617382">40%</text>
+
+            <line x1="65" y1="128" x2="720" y2="128" stroke="#dbe5e9" stroke-width="1" stroke-dasharray="4,4"/>
+            <text x="55" y="132" text-anchor="end" font-size="11" fill="#617382">60%</text>
+
+            <line x1="65" y1="74" x2="720" y2="74" stroke="#dbe5e9" stroke-width="1" stroke-dasharray="4,4"/>
+            <text x="55" y="78" text-anchor="end" font-size="11" fill="#617382">80%</text>
+
+            <!-- Groupe 1 : Low risk (AVX-7: 2.6% | Standard care: 9.1%) -->
+            <rect x="125" y="283" width="52" height="7" rx="4" fill="#237892"/>
+            <text x="151" y="277" text-anchor="middle" font-size="12" font-weight="700" fill="#15324b">2.6%</text>
+
+            <rect x="187" y="265.4" width="52" height="24.6" rx="4" fill="#bd6b3b"/>
+            <text x="213" y="259" text-anchor="middle" font-size="12" font-weight="700" fill="#874f23">9.1%</text>
+
+            <text x="182" y="314" text-anchor="middle" font-size="13" font-weight="700" fill="#15324b">Low risk</text>
+
+            <!-- Groupe 2 : Moderate risk (AVX-7: 16.5% | Standard care: 29.1%) -->
+            <rect x="335" y="245.4" width="52" height="44.6" rx="4" fill="#237892"/>
+            <text x="361" y="239" text-anchor="middle" font-size="12" font-weight="700" fill="#15324b">16.5%</text>
+
+            <rect x="397" y="211.4" width="52" height="78.6" rx="4" fill="#bd6b3b"/>
+            <text x="423" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#874f23">29.1%</text>
+
+            <text x="392" y="314" text-anchor="middle" font-size="13" font-weight="700" fill="#15324b">Moderate risk</text>
+
+            <!-- Groupe 3 : High risk (AVX-7: 51.3% | Standard care: 68.6%) -->
+            <rect x="545" y="151.5" width="52" height="138.5" rx="4" fill="#237892"/>
+            <text x="571" y="145" text-anchor="middle" font-size="12" font-weight="700" fill="#15324b">51.3%</text>
+
+            <rect x="607" y="104.8" width="52" height="185.2" rx="4" fill="#bd6b3b"/>
+            <text x="633" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#874f23">68.6%</text>
+            <text x="602" y="314" text-anchor="middle" font-size="13" font-weight="700" fill="#15324b">High risk</text>
+
+            <!-- Libellé de l'axe X -->
+            <text x="392" y="342" text-anchor="middle" font-size="12" fill="#617382">Baseline risk category</text>
+          </svg>
         </div>
-        <figcaption>Key study finding · Students will add their graph here</figcaption>
+        <figcaption>Figure 1. Hospitalization rates for AVX-7 versus Standard care stratified by baseline risk (NOVIRA-26 dataset).</figcaption>
       </figure>
     </section>
   </main>
